@@ -1,0 +1,75 @@
+{
+  "home": "Home",
+  "about": "About me",
+  "services": "Services",
+  "projects": "Projects",
+  "contact": "Contact",
+
+  "site-web": "Websites",
+
+ 
+  "name": " Douaa AZIZIANI",
+  "rol": "Digital Web Full Stack Developer",
+
+  "im": "Who I am",
+  "description": "I am Douaa AZIZIANI, a Digital Web Full Stack Developer currently in OFPPT, and a final-year intern.",
+  "my-description": "Motivated Digital Web Full Stack Developer currently in training in Digital Development at OFPPT and certified through a Bootcamp competition organized by Wafa Immobilier with INJAZ Al Maghrib. I continuously improve my skills, including artificial intelligence, to build modern, reliable, and result-oriented web solutions.",
+
+  "years": "",
+  "from": "From: Dar Bouazza, Nouaceur",
+  "btn-know-more": "Read more",
+  "tools": "Tools",
+
+  "design": "UX/UI Design",
+  "design-info": "Design of modern and intuitive interfaces for web applications, focused on user experience and usability.",
+  "development": "Web Development",
+  "development-info": "Development of complete, secure, and responsive web applications using modern technologies.",
+  "marketing": "Digital Solutions",
+  "marketing-info": "Building digital solutions that meet business needs and improve online presence.",
+  "data-management": "Data Management",
+  "data-management-info": "Design and management of relational databases with MySQL and NoSQL databases with MongoDB, ensuring structured, secure, and project-adapted data storage.",
+  "maintenance": "Web Maintenance",
+  "maintenance-info": "Maintenance, optimization, and continuous improvement of web applications.",
+  "seo": "Web Optimization",
+  "seo-info": "Improving performance, structure, and visibility of web applications.",
+  "optimization": "Performance Optimization",
+  "optimization-info": "Optimizing loading speed, code quality, and user experience.",
+
+  "uml-design": "UML Design",
+  "uml-design-info": "Complete UML modeling of functional and technical needs with use case, class, and sequence diagrams to structure the project efficiently.",
+  "scrum-management": "Scrum Project Management",
+  "scrum-management-info": "Project organization and tracking using Scrum: sprint planning, backlog management, team coordination, and iterative result-driven deliveries.",
+  "btn-more-projects": "More projects",
+
+  "contact-info": "Contact me by:",
+
+  "footer-info": "Portfolio created by Douaa AZIZIANI",
+
+  "about-info-1": "I am Douaa AZIZIANI, a Digital Web Full Stack Developer currently in training at OFPPT, and a final-year intern. I design complete, secure web applications aligned with real user needs.",
+  "about-info-2": "While currently in training in Digital Development (OFPPT), I also earned a participation certificate in a Bootcamp competition organized by Wafa Immobilier in collaboration with INJAZ Al Maghrib.",
+  "about-info-3": "I have delivered full-stack projects involving role management, databases, APIs, and security. These experiences strengthened my rigor, teamwork, and ability to deliver end-to-end solutions.",
+
+  "btn-cv": "Download CV",
+
+  "about-skills-1": "Languages: HTML, CSS, JavaScript, PHP, Python",
+  "about-skills-2": "Frameworks & Libraries: Bootstrap, jQuery, React, Laravel",
+  "about-skills-3": "Databases: MySQL",
+  "about-skills-4": "Full-stack web development with role-based access and security",
+  "about-skills-5": "Object-Oriented Programming (Python)",
+  "about-skills-claude": "Knowledge of Cloud services for hosting, deployment, and improving application availability.",
+
+  "projects-link": "Link:",
+  "projects-tec": "Technologies used:",
+
+  "projects-info-1-p1": "Mommy Cake – Complete cake and pastry recipe website.",
+  "projects-info-1-p2": "Multi-user platform with User, Author, and Admin interfaces, dynamic content management, and database integration.",
+
+  "projects-info-2-p1": "Intelligent Job Search Platform.",
+  "projects-info-2-p2": "Secure web platform integrating AI agents for CV and email analysis, CV generation, and role-based APIs for companies, candidates, and administrators.",
+
+  "projects-info-3-p1": "Library Management System.",
+  "projects-info-3-p2": "Laravel-based web application for managing books, users, and basic library operations.",
+
+  "projects-info-4-p1": "Python Programs (OOP).",
+  "projects-info-4-p2": "Collection of Python programs developed using object-oriented programming concepts."
+}

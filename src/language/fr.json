@@ -1,0 +1,74 @@
+﻿{
+  "home": "Accueil",
+  "about": "À propos",
+  "services": "Services",
+  "projects": "Projets",
+  "contact": "Contact",
+
+  "site-web": "Sites web",
+
+ 
+  "name": " Douaa AZIZIANI",
+  "rol": "Développeuse Digital Web Full Stack",
+
+  "im": "Qui je suis",
+  "description": "Développeuse Digital Web Full Stack en cours de formation à l'OFPPT, actuellement stagiaire en dernière année.",
+  "my-description": "Sérieuse, organisée et engagée, je m’investis pleinement dans les projets qui me sont confiés. Mon objectif est d’intégrer un environnement professionnel stimulant afin de mettre mes compétences au service de projets innovants et de continuer à évoluer dans le domaine du développement web.",
+  "years": "",
+  "from": "De : Dar Bouazza, Nouaceur",
+  "btn-know-more": "En savoir plus",
+  "tools": "Outils",
+
+  "design": "Design UX/UI",
+  "design-info": "Conception d'interfaces modernes et intuitives pour des applications web, orientées expériences utilisateur.",
+  "development": "Développement web",
+  "development-info": "Développement d'applications web complètes, sécurisées et responsives en utilisant des technologies modernes.",
+  "marketing": "Solutions digitales",
+  "marketing-info": "Création de solutions digitales répondant aux besoins métiers et améliorant la présence en ligne.",
+  "data-management": "Gestion des données",
+  "data-management-info": "Conception et gestion de bases de données relationnelles avec MySQL et de bases NoSQL avec MongoDB, pour un stockage structuré, sécurisé et adapté aux besoins du projet.",
+  "maintenance": "Maintenance web",
+  "maintenance-info": "Maintenance, optimisation et amélioration continue des applications web.",
+  "seo": "Optimisation web",
+  "seo-info": "Amélioration des performances, de la structure et de la visibilité des applications web.",
+  "optimization": "Optimisation des performances",
+  "optimization-info": "Optimisation de la vitesse de chargement, de la qualité du code et de l’expérience utilisateur.",
+
+  "uml-design": "Conception UML",
+  "uml-design-info": "Modélisation UML complète des besoins fonctionnels et techniques avec diagrammes de cas d’utilisation, classes et séquences pour structurer efficacement le projet.",
+  "scrum-management": "Gestion De Projet en méthodologie Agile Scrum.",
+  "scrum-management-info": "Organisation et suivi des projets selon la méthode Scrum : planification des sprints, gestion du backlog, coordination d’équipe et livraisons progressives orientées résultats.",
+  "btn-more-projects": "Plus de projets",
+
+  "contact-info": "Contactez-moi par :",
+
+  "footer-info": "Portfolio créé par Douaa AZIZIANI",
+
+  "about-info-1": "Je suis Douaa AZIZIANI, Développeuse Digital Web Full Stack en cours de formation  à l’OFPPT, actuellement stagiaire en dernière année. Je conçois des applications web complètes, sécurisées et alignées sur les besoins réels des utilisateurs, afin de répondre efficacement aux attentes et objectifs des clients.",
+  "about-info-2": "En cours de formation en Développement Digital (OFPPT), j’ai également obtenu un certificat de participation à une compétition Bootcamp organisée par Wafa Immobilier en collaboration avec INJAZ Al Maghrib.",
+  "about-info-3": "J’ai réalisé des projets web full stack incluant la gestion des rôles, les bases de données, les API et la sécurité. Ces expériences m’ont permis de renforcer ma rigueur, ma collaboration en équipe et ma capacité à livrer des solutions de bout en bout.",
+
+  "btn-cv": "Télécharger le CV",
+
+  "about-skills-1": "Langages : HTML, CSS, JavaScript, PHP, Python",
+  "about-skills-2": "Frameworks et librairies : Bootstrap, jQuery, React, Laravel",
+  "about-skills-3": "Bases de données : MySQL",
+  "about-skills-4": "Développement web full stack avec gestion des rôles et sécurité",
+  "about-skills-5": "Programmation Orientée Objet (Python)",
+  "about-skills-claude": "Connaissances des services Cloud pour l’hébergement, le déploiement et l’amélioration de la disponibilité des applications.",
+
+  "projects-link": "Lien :",
+  "projects-tec": "Technologies utilisées :",
+
+  "projects-info-1-p1": "Mommy Cake – Site web complet de recettes de cakes et pâtisserie.",
+  "projects-info-1-p2": "Plateforme multi-utilisateurs avec interfaces Utilisateur, Auteur et Administrateur, gestion dynamique du contenu et base de données.",
+
+  "projects-info-2-p1": "Plateforme intelligente de recherche d’emploi.",
+  "projects-info-2-p2": "Plateforme web sécurisée intégrant des agents d’intelligence artificielle pour l’analyse des CV et des emails, la génération de CV et des API distinctes pour les entreprises, les candidats et les administrateurs.",
+
+  "projects-info-3-p1": "Système de gestion de bibliothèque.",
+  "projects-info-3-p2": "Application web développée avec Laravel pour la gestion des livres, des utilisateurs et des opérations de base.",
+
+  "projects-info-4-p1": "Programmes Python (POO).",
+  "projects-info-4-p2": "Ensemble de programmes développés en Python en utilisant la programmation orientée objet."
+}
